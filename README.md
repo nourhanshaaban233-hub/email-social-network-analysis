@@ -1,4 +1,4 @@
-# 🕸️ Email Network Analysis · Who Talks to Whom?
+﻿# 🕸️ Email Network Analysis · Who Talks to Whom?
 
 Social network analysis of a real **European research institution's email network**: 265K people and 420K email links. Find the hubs, the bridges and the communities hidden in who emails whom.
 
@@ -46,8 +46,8 @@ They also carry over directly to knowledge graphs, such as KPI and process graph
 ## How to run
 
 ```bash
-git clone https://github.com/nourhanshaaban233-hub/email-network-analysis.git
-cd email-network-analysis
+git clone https://github.com/nourhanshaaban233-hub/email-social-network-analysis.git
+cd email-social-network-analysis
 pip install -r requirements.txt
 jupyter lab notebooks/email_network_analysis.ipynb
 ```
