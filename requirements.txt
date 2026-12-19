@@ -1,0 +1,5 @@
+igraph
+pandas
+matplotlib
+pycairo
+jupyterlab
