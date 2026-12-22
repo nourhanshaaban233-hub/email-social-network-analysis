@@ -1,14 +1,23 @@
-﻿# 🕸️ Email Network Analysis · Who Talks to Whom?
+# 🕸️ Email Network Analysis: Who Talks to Whom?
 
-Social network analysis of a real **European research institution's email network**: 265K people and 420K email links. Find the hubs, the bridges and the communities hidden in who emails whom.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" width="100%" alt="A few busy hubs hold the whole network together. Illustration of three hubs, each linked to many people who have only one contact. 78% have only one contact. 265,214 email addresses mapped.">
+</picture>
 
-![Python](https://img.shields.io/badge/Python-3.8-3776AB?logo=python&logoColor=white)
-![igraph](https://img.shields.io/badge/igraph-Graph%20Analytics-0A7D70)
-![Data](https://img.shields.io/badge/Data-SNAP%20Email--EuAll-2C62A0)
+A map of 265,214 email addresses at a European research institution and the 420,045 links between them. It finds the busy hubs, the bridges and the groups.
+
+- **Problem:** In a network this large, nobody can see who holds it together.
+- **Approach:** Built the network from sender and receiver pairs, then measured how connected each address is and which groups form.
+- **Result:** 78% of the addresses have only one contact. A few hubs link to thousands, mostly to people who have few contacts themselves, so the network depends on those hubs.
+
+**[Open the notebook](notebooks/email_network_analysis.ipynb)** · [Run it yourself](#how-to-run)
+
+*Python, igraph, pandas · Public Email-EuAll data from Stanford SNAP*
 
 ---
 
-## The network at a glance
+## Results in detail
 
 | Metric | Value | What it tells us |
 |---|---|---|
@@ -20,7 +29,7 @@ Social network analysis of a real **European research institution's email networ
 | Clustering coefficient | 0.004 | Few closed triangles across the whole graph |
 | Degree assortativity | **−0.21** | Hubs mostly connect to low-degree nodes (a hub-and-spoke pattern) |
 
-## Approach
+## How it works
 
 ```mermaid
 %%{init: {'theme':'base','flowchart':{'curve':'basis','htmlLabels':true},'themeVariables':{'fontFamily':'Segoe UI, Inter, Helvetica, Arial, sans-serif','fontSize':'14px','primaryColor':'#D7F2EE','primaryBorderColor':'#0A7D70','primaryTextColor':'#053B35','secondaryColor':'#E4E1FA','secondaryBorderColor':'#5A48C2','secondaryTextColor':'#2A1F72','tertiaryColor':'#FDF1D2','tertiaryBorderColor':'#C98A0B','tertiaryTextColor':'#5C3E00','lineColor':'#7A8BA0','clusterBkg':'#F4F7FB','clusterBorder':'#B8C4D6','edgeLabelBackground':'#FFFFFF','actorBkg':'#D7F2EE','actorBorder':'#0A7D70','actorTextColor':'#053B35','signalColor':'#5A6B80','noteBkgColor':'#FDF1D2','noteBorderColor':'#C98A0B','labelBoxBkgColor':'#E4E1FA','cScale0':'#0A7D70','cScale1':'#5A48C2','cScale2':'#E07A5F','cScale3':'#2C62A0','cScale4':'#C98A0B','cScale5':'#C2477D','cScale6':'#4C8A2B','cScale7':'#0E9AA7','cScaleLabel0':'#ffffff','cScaleLabel1':'#ffffff','cScaleLabel2':'#ffffff','cScaleLabel3':'#ffffff','cScaleLabel4':'#ffffff','cScaleLabel5':'#ffffff','cScaleLabel6':'#ffffff','cScaleLabel7':'#ffffff'}}}%%
@@ -71,4 +80,4 @@ Data: [Email-EuAll](https://snap.stanford.edu/data/email-EuAll.html) from the St
 
 ---
 
-**Nourhan Aly El-Deweek** · [LinkedIn](https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221)
+**Nourhan Aly El-Deweek** · [LinkedIn](https://www.linkedin.com/in/nourhan-aly-el-deweek-09853a221) · [More projects](https://github.com/nourhanshaaban233-hub)
