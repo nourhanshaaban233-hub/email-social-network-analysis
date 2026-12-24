@@ -1,9 +1,11 @@
 # 🕸️ Email Network Analysis: Who Talks to Whom?
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img src="assets/overview-light.svg" width="100%" alt="A few busy hubs hold the whole network together. Illustration of three hubs, each linked to many people who have only one contact. 78% have only one contact. 265,214 email addresses mapped.">
+  <img src="assets/overview-light.svg" width="480" alt="A few busy hubs hold the whole network together. Illustration of three hubs, each linked to many people who have only one contact. 78% have only one contact. 265,214 email addresses mapped.">
 </picture>
+</p>
 
 A map of 265,214 email addresses at a European research institution and the 420,045 links between them. It finds the busy hubs, the bridges and the groups.
 
